@@ -1,4 +1,4 @@
-# Food-Delivery-
+# Food-Delivery- Html CSS JavaScript python MySQL 
 # Miscellaneous
 *.class
 *.log
